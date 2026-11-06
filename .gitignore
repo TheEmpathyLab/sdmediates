@@ -5,3 +5,6 @@ site/images/*-bw.jpg
 agenda-notes.md
 # session notes: local only, never committed or published
 sessions/
+
+# design working files: local only
+design/
