@@ -353,6 +353,7 @@ a { color: var(--tide); text-underline-offset: 0.18em; }
 }
 .step:last-child::before { background: var(--marigold); color: var(--ink); }
 .step p { margin: 0; font-size: 0.98em; }
+.process-note { margin: 3rem 0 0; max-width: 40rem; color: #a9bfba; font-style: italic; }
 
 @media (max-width: 52rem) {
   .steps { grid-template-columns: 1fr; gap: 0; }
