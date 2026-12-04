@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Georgia Parenting Plan | SD Mediates</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A fillable Georgia parenting plan form. Your answers stay in your browser.">
+<style>
+  :root { --ink:#111; --rule:#555; --fill:#0b3d91; --paper:#fff; --bg:#e9e7e2; }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0; font-family: "Times New Roman", Times, Georgia, serif; font-size: 12pt; line-height: 1.45; color: var(--ink); }
+
+  /* ---------- toolbar (screen only) ---------- */
+  .bar { position: sticky; top: 0; z-index: 10; background: #23272e; color: #fff; font-family: -apple-system, system-ui, Segoe UI, sans-serif; font-size: 13px;
+         display: flex; gap: 8px; align-items: center; padding: 8px 14px; flex-wrap: wrap; }
+  .bar b { font-weight: 600; margin-right: 8px; }
+  .bar button, .bar label.btn { background: #3a404a; color: #fff; border: 0; border-radius: 6px; padding: 7px 12px; font: inherit; cursor: pointer; }
+  .bar button:hover, .bar label.btn:hover { background: #4b5260; }
+  .bar .primary { background: #2f6fde; } .bar .primary:hover { background: #3d7bea; }
+  .bar .spacer { flex: 1; }
+  .bar .status { opacity: .75; }
+  .bar label.chk { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  .bar input[type=file] { display: none; }
+
+  .notice { font-family: -apple-system, system-ui, Segoe UI, sans-serif; font-size: 13px; line-height: 1.5; background: #fffbea; border: 1px solid #ead9a0; color: #3d3420;
+            width: 8.5in; max-width: calc(100% - 24px); margin: 18px auto 0; padding: 10px 14px; border-radius: 6px; display: flex; gap: 14px; align-items: flex-start; }
+  .notice button { flex: none; background: #3d3420; color: #fff; border: 0; border-radius: 5px; padding: 5px 10px; font: inherit; cursor: pointer; }
+
+  /* ---------- page ---------- */
+  .page { background: var(--paper); width: 8.5in; max-width: 100%; margin: 24px auto; padding: 1in 1in; box-shadow: 0 2px 14px rgba(0,0,0,.12); }
+  h1 { text-align: center; font-size: 13pt; letter-spacing: .08em; margin: 22px 0 18px; }
+  h2 { font-size: 12pt; margin: 26px 0 8px; }
+  h3 { font-size: 12pt; margin: 18px 0 6px; break-after: avoid; }
+  h2, h4 { break-after: avoid; }
+  tr { break-inside: avoid; }
+  h4 { font-size: 12pt; margin: 14px 0 4px; font-weight: bold; text-decoration: underline; }
+  p { margin: 6px 0; }
+  .center { text-align: center; }
+  .indent { margin-left: .4in; }
+  .indent2 { margin-left: .8in; }
+  .caps { text-transform: uppercase; font-weight: bold; }
+  .small { font-size: 10.5pt; }
+  .blk { break-inside: avoid; page-break-inside: avoid; }
+  .pb { break-before: page; page-break-before: always; }
+
+  /* caption */
+  .caption { display: grid; grid-template-columns: 1fr 24px 1fr; margin-top: 18px; }
+  .caption .l > div { min-height: 2.1em; }
+  .caption .mid { text-align: center; white-space: pre-line; }
+  .caption .r { padding-left: 10px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+
+  /* inputs look like blanks */
+  input[type=text], input[type=date], input[type=time], select {
+    font: inherit; color: var(--fill); border: 0; border-bottom: 1px solid var(--rule); background: transparent;
+    padding: 0 3px; margin: 0 2px; min-width: 0; border-radius: 0; height: 1.35em; vertical-align: baseline; }
+  input[type=text]:focus, textarea:focus, select:focus { outline: none; background: #fff7d6; }
+  input.w1 { width: 1in; } input.w15 { width: 1.5in; } input.w2 { width: 2in; } input.w25 { width: 2.5in; } input.w3 { width: 3in; }
+  input.w05 { width: .55in; } input.full { width: 100%; margin: 0; }
+  select { -webkit-appearance: none; appearance: none; padding-right: 4px; cursor: pointer; }
+  textarea { font: inherit; color: var(--fill); width: 100%; border: 0; resize: none; overflow: hidden; display: block; padding: 0 3px; margin: 4px 0 10px;
+    min-height: 5.1em; line-height: 1.7em; background: transparent;
+    background-image: linear-gradient(to bottom, transparent calc(1.7em - 1px), var(--rule) calc(1.7em - 1px), var(--rule) 1.7em);
+    background-size: 100% 1.7em; background-attachment: local; }
+
+  /* check boxes / radios render as square boxes */
+  input[type=radio], input[type=checkbox] {
+    -webkit-appearance: none; appearance: none; width: 13px; height: 13px; border: 1.2px solid var(--ink); margin: 0 6px 0 0;
+    vertical-align: -1px; cursor: pointer; position: relative; background: #fff; flex: none; }
+  input[type=radio]:checked::after, input[type=checkbox]:checked::after {
+    content: "✕"; position: absolute; inset: 0; text-align: center; font: bold 11px/11px Arial, sans-serif; color: var(--fill); }
+  .opt { display: block; margin: 4px 0; cursor: pointer; }
+  .opt.inline { display: inline-block; margin: 0 14px 0 0; }
+  .opt > input { margin-right: 8px; }
+
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 10px; }
+  th, td { padding: 3px 6px; text-align: left; vertical-align: bottom; }
+  table.grid th, table.grid td { border: 1px solid #333; }
+  table.grid th { font-weight: bold; background: #f3f3f3; text-align: center; }
+  td.c, th.c { text-align: center; }
+  td input[type=text] { width: 100%; margin: 0; }
+  table.grid td input[type=text] { border-bottom: 0; }
+  .ro { color: var(--fill); }
+
+  .sig { display: grid; grid-template-columns: 1fr 1fr; gap: .6in; margin-top: .55in; }
+  .sig div { border-top: 1px solid var(--ink); padding-top: 3px; }
+  .note { font-family: -apple-system, system-ui, sans-serif; font-size: 11px; color: #8a5a00; background: #fff4d6; border: 1px solid #f0d58a; padding: 4px 8px; border-radius: 4px; margin: 6px 0; }
+  .hidden-x { display: none; }
+
+  /* ---------- print ---------- */
+  @page { size: letter; margin: 0.9in 1in; }
+  @media print {
+    textarea { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    ::placeholder { color: transparent !important; }
+    html, body { background: #fff; }
+    .bar, .note, .noprint { display: none !important; }
+    .page { box-shadow: none; margin: 0; padding: 0; width: auto; }
+    input[type=text], input[type=date], input[type=time], select, textarea, .ro { color: #000; }
+    input[type=text]:focus, textarea:focus { background: transparent; }
+    body.mono-ink input[type=radio]:checked::after, body.mono-ink input[type=checkbox]:checked::after { color: #000; }
+    body.hide-empty .opt-empty { display: none; }
+    a { color: inherit; text-decoration: none; }
+  }
+  body.mono-ink input[type=radio]:checked::after, body.mono-ink input[type=checkbox]:checked::after { color: inherit; }
+  @media (max-width: 760px) { .page { padding: .45in .35in; } }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <a href="https://sdmediates.com" style="color:#fff;text-decoration:none;font-weight:600">SD Mediates</a><span style="opacity:.5">/</span><b>Parenting Plan</b>
+  <button class="primary" id="btnPrint" title="Print, or choose “Save as PDF” as the printer">Print / Save as PDF</button>
+  <button id="btnSave" title="Download your answers as a small file you can reopen later">Save answers…</button>
+  <label class="btn" title="Reopen a saved answers file">Open answers…<input type="file" id="fileOpen" accept=".json,application/json"></label>
+  <button id="btnClear">Clear form</button>
+  <span class="spacer"></span>
+  <span class="status" id="status">Autosaves in this browser</span>
+</div>
+
+<div class="notice noprint" id="notice">
+  <div><strong>Before you start:</strong> This is the general Georgia parenting plan form, made easier to fill in. It is not legal advice, and some counties require their own version, so check with the clerk of the court where you will file.
+  <strong>Your privacy:</strong> nothing you type is sent to SD Mediates or anyone else. It stays in this browser until you save or print it.</div>
+  <button id="noticeClose" aria-label="Dismiss">Got it</button>
+</div>
+
+<div class="page" id="doc">
+
+  <div class="center"><input type="text" class="w2" id="county" placeholder="County"> COUNTY SUPERIOR COURT<br>STATE OF GEORGIA</div>
+
+  <div class="caption">
+    <div class="l">
+      <div><input type="text" class="full" id="plaintiff" placeholder="Plaintiff’s name"></div>
+      <div>Plaintiff,</div>
+      <div class="center" style="min-height:1.6em">vs.</div>
+      <div><input type="text" class="full" id="defendant" placeholder="Defendant’s name"></div>
+      <div>Defendant.</div>
+    </div>
+    <div class="mid">)
+)
+)
+)
+)
+)
+)</div>
+    <div class="r">
+      <div>Civil Action</div>
+      <div>Case Number <input type="text" class="w15" id="caseNo"></div>
+    </div>
+  </div>
+
+  <h1>PARENTING PLAN</h1>
+
+  <label class="opt"><input type="radio" name="preparedBy" value="parties"> The parties have agreed to the terms of this plan and this information has been furnished by both parties to meet the requirements of OCGA Section 19-9-1. The parties agree on the terms of the plan and affirm the accuracy of the information provided, as shown by their signatures at the end of this order.</label>
+  <label class="opt"><input type="radio" name="preparedBy" value="judge"> This plan has been prepared by the judge.</label>
+
+  <div style="display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin-top:12px">
+    <div>This plan</div>
+    <div>
+      <label class="opt"><input type="radio" name="planType" value="new"> is a new plan.</label>
+      <label class="opt"><input type="radio" name="planType" value="modPlan"> modifies an existing Parenting Plan dated <input type="text" class="w15" id="modPlanDate">.</label>
+      <label class="opt"><input type="radio" name="planType" value="modOrder"> modifies an existing Order dated <input type="text" class="w15" id="modOrderDate">.</label>
+    </div>
+  </div>
+
+  <table class="grid blk" id="kidsTable" style="margin-top:16px">
+    <thead><tr><th style="width:62%">Child’s Name</th><th>Date of Birth</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note noprint">Enter each child once here. Their names flow into Section I.B automatically.</p>
+
+  <h2>I. Custody and Decision Making:</h2>
+
+  <div class="indent blk">
+    <h3>A. Legal Custody shall be (choose one:)</h3>
+    <div class="indent">
+      <label class="opt"><input type="radio" name="legal" value="mother"> with the Mother</label>
+      <label class="opt"><input type="radio" name="legal" value="father"> with the Father</label>
+      <label class="opt"><input type="radio" name="legal" value="joint"> Joint</label>
+    </div>
+  </div>
+
+  <div class="indent">
+    <h3>B. Primary Physical Custodian</h3>
+    <p>For each of the children named below the primary physical custodian shall be:</p>
+    <table class="grid" id="physTable">
+      <thead><tr><th>Child’s Name</th><th style="width:1.3in">d/o/b</th><th class="c" style="width:.75in">Mother</th><th class="c" style="width:.75in">Father</th><th class="c" style="width:.75in">Joint</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <p class="caps" style="margin:10px 0">Where joint physical custody is chosen by the parents or ordered by the court, a detailed plan of the living arrangements of the child(ren) shall be attached and made a part of this parenting plan.</p>
+
+  <div class="indent blk">
+    <h3>C. Day-To-Day Decisions</h3>
+    <p>Each parent shall make decisions regarding the day-to-day care of a child while the child is residing with that parent, including any emergency decisions affecting the health or safety of a child.</p>
+  </div>
+
+  <div class="indent blk">
+    <h3>D. Major Decisions</h3>
+    <p>Major decisions regarding each child shall be made as follows:</p>
+    <table id="majorTable"><tbody></tbody></table>
+  </div>
+
+  <div class="indent blk">
+    <h3>E. Disagreements</h3>
+    <p>Where parents have elected joint decision making in Section I.D above, please explain how any disagreements in decision-making will be resolved.</p>
+    <textarea id="disagree"></textarea>
+  </div>
+
+  <h2>II. Parenting Time/Visitation Schedules</h2>
+
+  <div class="indent">
+    <h3>A. Parenting Time/Visitation</h3>
+    <p>During the term of this parenting plan the non-custodial parent shall have at a minimum the following rights of parenting time / visitation (choose an item):</p>
+    <label class="opt"><input type="radio" name="wkend" value="1-3"> The weekend of the first and third Friday of each month.</label>
+    <label class="opt"><input type="radio" name="wkend" value="1-3-5"> The weekend of the first, third, and fifth Friday of each month.</label>
+    <label class="opt"><input type="radio" name="wkend" value="2-4"> The weekend of the second and fourth Friday of each month.</label>
+    <label class="opt"><input type="radio" name="wkend" value="eow"> Every other weekend starting on <input type="text" class="w15" id="eowStart">.</label>
+    <label class="opt"><input type="radio" name="wkend" value="each"> Each <input type="text" class="w1" id="eachDay"> starting at <input type="text" class="w05" id="eachStart"><select id="eachStartAp"><option>a.m./p.m.</option><option>a.m.</option><option>p.m.</option></select> and ending <input type="text" class="w1" id="eachEnd"><select id="eachEndAp"><option>a.m./p.m.</option><option>a.m.</option><option>p.m.</option></select>.</label>
+    <label class="opt"><input type="radio" name="wkend" value="other"> Other: <input type="text" class="w3" id="wkendOther">.</label>
+
+    <label class="opt" style="margin-top:12px"><input type="checkbox" id="weekdayOn"> and weekday parenting time / visitation on (choose an item):</label>
+    <div class="indent">
+      <label class="opt"><input type="radio" name="weekday" value="none"> None</label>
+      <label class="opt"><input type="radio" name="weekday" value="wed"> Every Wednesday Evening</label>
+      <label class="opt"><input type="radio" name="weekday" value="altwed"> Every other Wednesday during the week prior to a non-visitation weekend.</label>
+      <label class="opt"><input type="radio" name="weekday" value="days"> Every <input type="text" class="w1" id="wdDay1"> and <input type="text" class="w1" id="wdDay2"> evening.</label>
+      <label class="opt"><input type="radio" name="weekday" value="other"> Other: <input type="text" class="w3" id="weekdayOther"></label>
+    </div>
+
+    <p class="blk" style="margin-top:12px">For purposes of this parenting plan, a weekend will start at <input type="text" class="w05" id="wkStartT"><select id="wkStartAp"><option>a.m./p.m.</option><option>a.m.</option><option>p.m.</option></select> on
+      <select id="wkStartDay"><option value="">[Thursday / Friday / Saturday / Other]</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option value="other">Other:</option></select><input type="text" class="w1" id="wkStartDayOther" placeholder="other">
+      and end at <input type="text" class="w05" id="wkEndT"><select id="wkEndAp"><option>a.m./p.m.</option><option>a.m.</option><option>p.m.</option></select> on
+      <select id="wkEndDay"><option value="">[Sunday / Monday / Other]</option><option>Sunday</option><option>Monday</option><option value="other">Other:</option></select><input type="text" class="w1" id="wkEndDayOther" placeholder="other">.</p>
+
+    <p class="blk">Weekday visitation will begin at <input type="text" class="w05" id="wdBeginT"><select id="wdBeginAp"><option>a.m./p.m.</option><option>a.m.</option><option>p.m.</option></select> and will end
+      <select id="wdEndMode"><option value="">______________</option><option value="at">at</option><option value="school">when the child(ren) return(s) to school or day care the next morning</option><option value="other">Other:</option></select>
+      <input type="text" class="w05" id="wdEndT" placeholder="time"><span id="wdEndPm"> p.m.</span><input type="text" class="w25" id="wdEndOther" placeholder="describe">.</p>
+
+    <p class="blk">This parenting schedule begins:
+      <label class="opt inline" style="margin-left:10px"><input type="radio" name="begins" value="custom"><input type="text" class="w2" id="beginsCustom" placeholder="day and time"></label> OR
+      <label class="opt inline" style="margin-left:10px"><input type="radio" name="begins" value="order"> date of the Court’s Order</label></p>
+
+    <h3 style="margin-top:22px;break-after:avoid">B. Major Holidays and Vacation Periods</h3>
+
+    <div class="blk">
+      <h4>Thanksgiving</h4>
+      <p>The day to day schedule shall apply unless other arrangements are set forth:</p>
+      <textarea id="thanks"></textarea>
+      <p>beginning <input type="text" class="w2" id="thanksBegin">.</p>
+    </div>
+
+    <div class="blk">
+      <h4>Winter Vacation</h4>
+      <p>The <label class="opt inline"><input type="radio" name="winterParent" value="mother">mother</label><label class="opt inline"><input type="radio" name="winterParent" value="father">father</label>
+      shall have the child(ren) for the first period from the day and time school is dismissed until December <input type="text" class="w05" id="winterDec"> at <input type="text" class="w05" id="winterTime"><select id="winterAp"><option>a.m./p.m.</option><option>a.m.</option><option>p.m.</option></select> in
+      <label class="opt inline"><input type="radio" name="winterYears" value="odd">odd numbered years</label><label class="opt inline"><input type="radio" name="winterYears" value="even">even numbered years</label><label class="opt inline"><input type="radio" name="winterYears" value="every">every year</label>.
+      The other parent will have the child(ren) for the second period from the day and time indicated above until 6:00 p.m. on the evening before school resumes. Unless otherwise indicated, the parties shall alternate the first and second periods each year.</p>
+      <p>Other agreement of the parents:</p>
+      <textarea id="winterOther"></textarea>
+    </div>
+
+    <div class="blk">
+      <h4>Summer Vacation</h4>
+      <p>Define summer vacation period: <input type="text" class="w3" id="summerDefine" style="width:3.6in"></p>
+      <p>The day to day schedule shall apply unless other arrangements are set forth:</p>
+      <textarea id="summer"></textarea>
+      <p>beginning <input type="text" class="w2" id="summerBegin">.</p>
+    </div>
+
+    <div class="blk">
+      <h4>Spring Vacation (if applicable)</h4>
+      <p>Define: <input type="text" style="width:5in" id="springDefine"></p>
+      <p>The day to day schedule shall apply unless other arrangements are set forth:</p>
+      <textarea id="spring"></textarea>
+      <p>beginning <input type="text" class="w2" id="springBegin">.</p>
+    </div>
+
+    <div class="blk">
+      <h4>Fall Vacation (if applicable)</h4>
+      <p>Define: <input type="text" style="width:5in" id="fallDefine"></p>
+      <p>The day to day schedule shall apply unless other arrangements are set forth:</p>
+      <textarea id="fall"></textarea>
+      <p>beginning <input type="text" class="w2" id="fallBegin">.</p>
+    </div>
+
+    <div>
+      <h3>C. Other Holiday Schedule (if applicable)</h3>
+      <p>Indicate if child(ren) will be with the parent in ODD or EVEN numbered years or indicate EVERY year:</p>
+      <table class="grid" id="holTable">
+        <thead><tr><th style="width:40%">Holiday</th><th>Mother</th><th>Father</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="note noprint">Type in the Mother/Father cells, or pick Odd years / Even years / Every year from the suggestions.</p>
+      <datalist id="oddeven"><option value="Odd years"><option value="Even years"><option value="Every year"></datalist>
+    </div>
+
+    <div class="blk">
+      <h3>D. Other extended periods of time during school, etc. (refer to the school schedule)</h3>
+      <textarea id="extended"></textarea>
+    </div>
+
+    <div class="blk">
+      <h3>E. Start and end dates for holiday visitation</h3>
+      <p>For the purposes of this parenting plan, the holiday will start and end as follows (choose one):</p>
+      <label class="opt"><input type="radio" name="holStart" value="fri"> Holidays that fall on Friday will include the following Saturday and Sunday</label>
+      <label class="opt"><input type="radio" name="holStart" value="mon"> Holidays that fall on Monday will include the preceding Saturday and Sunday</label>
+      <label class="opt"><input type="radio" name="holStart" value="other"> Other: <input type="text" style="width:4.4in" id="holStartOther"></label>
+    </div>
+
+    <div class="blk">
+      <h3>F. Coordination of Parenting Schedules</h3>
+      <p>Check if applicable:</p>
+      <label class="opt"><input type="checkbox" id="holPrecedence"> The holiday parenting time/visitation schedule takes precedence over the regular parenting time/visitation schedule.</label>
+      <label class="opt"><input type="checkbox" id="extVisit"> When the child(ren) is/are with a parent for an extended parenting time/visitation period (such as summer), the other parent shall be entitled to visit with the child(ren) during the extended period, as follows:</label>
+      <textarea id="extVisitText"></textarea>
+    </div>
+
+    <div>
+      <h3>G. Transportation Arrangements</h3>
+      <p>For visitation, the place of meeting for the exchange of the child(ren) shall be:</p>
+      <textarea id="exchangePlace"></textarea>
+      <p>The <select id="transStart"><option value="">______________</option><option>Mother</option><option>Father</option><option>Plaintiff</option><option>Defendant</option><option>receiving parent</option><option>delivering parent</option></select> will be responsible for transportation of the child at the beginning of visitation.</p>
+      <p>The <select id="transEnd"><option value="">______________</option><option>Mother</option><option>Father</option><option>Plaintiff</option><option>Defendant</option><option>receiving parent</option><option>delivering parent</option></select> will be responsible for transportation of the child at the conclusion of visitation.</p>
+      <p>Transportation costs, if any, will be allocated as follows:</p>
+      <textarea id="transCost"></textarea>
+      <p>Other provisions:</p>
+      <textarea id="transOther"></textarea>
+    </div>
+
+    <div class="blk">
+      <h3>H. Contacting the child</h3>
+      <p>When the child or children are in the physical custody of one parent, the other parent will have the right to contact the child or children as follows:</p>
+      <label class="opt"><input type="checkbox" id="contactPhone"> Telephone</label>
+      <label class="opt"><input type="checkbox" id="contactOther"> Other: <input type="text" style="width:4.6in" id="contactOtherText"></label>
+      <label class="opt"><input type="checkbox" id="contactLimit"> Limitations on contact: <input type="text" style="width:3.8in" id="contactLimitText"></label>
+    </div>
+
+    <div>
+      <h3>I. Supervision of Parenting Time (if applicable)</h3>
+      <label class="opt"><input type="checkbox" id="supOn"> Check here if Applicable</label>
+      <p>Supervised parenting time shall apply during the day-to-day schedule as follows:</p>
+      <div class="indent">
+        <p>Place: <input type="text" style="width:4.5in" id="supPlace"></p>
+        <p>Person/Organization supervising: <input type="text" style="width:3in" id="supWho"></p>
+        <p>Responsibility for cost: <label class="opt inline" style="margin-left:10px"><input type="radio" name="supCost" value="mother">mother</label><label class="opt inline"><input type="radio" name="supCost" value="father">father</label><label class="opt inline"><input type="radio" name="supCost" value="both">both equally</label></p>
+      </div>
+    </div>
+
+    <div class="blk">
+      <h3>J. Communication Provisions</h3>
+      <p>Please check:</p>
+      <label class="opt"><input type="checkbox" id="commNotify"> Each parent shall promptly notify the other parent of a change of address, phone number or cell phone number. A parent changing residence must give at least 30 days notice of the change and provide the full address of the new residence.</label>
+      <label class="opt"><input type="checkbox" id="commFV"> Due to prior acts of family violence, the address of the child(ren) and victim of family violence shall be kept confidential. The protected parent shall promptly notify the other parent, through a third party, of any change in contact information necessary to conduct visitation.</label>
+    </div>
+  </div>
+
+  <div>
+    <h2>III. Access to Records and Information</h2>
+    <div class="indent">
+      <h3>Rights of the Parents</h3>
+      <p>Absent agreement to limitations or court ordered limitations, pursuant to O.C.G.A. § 19-9-1 (b) (1) (D), both parents are entitled to access to all of the child(ren)’s records and information, including, but not limited to, education, health, extracurricular activities, and religious communications. Designation as a non-custodial parent does not affect a parent’s right to equal access to these records.</p>
+      <p>Limitations on access rights:</p>
+      <textarea id="recLimits"></textarea>
+      <p>Other Information Sharing Provisions:</p>
+      <textarea id="recOther"></textarea>
+    </div>
+  </div>
+
+  <div class="blk">
+    <h2>IV. Modification of Plan or Disagreements</h2>
+    <p>Parties may, by mutual agreement, vary the parenting time/visitation; however, such agreement shall not be a binding court order. Custody shall only be modified by court order.</p>
+    <p>Should the parents disagree about this parenting plan or wish to modify it, they must make a good faith effort to resolve the issue between them.</p>
+  </div>
+
+  <div class="blk">
+    <h2>V. Special Considerations</h2>
+    <p>Please attach an addendum detailing any special circumstances of which the Court should be aware (e.g., health issues, educational issues, etc.)</p>
+    <textarea id="special"></textarea>
+  </div>
+
+  <div class="blk">
+    <h2>VI. Parents’ Consent</h2>
+    <p>Please review the following and initial:</p>
+    <div class="indent">
+      <p>1. We recognize that a close and continuing parent-child relationship and continuity in the child’s life is in the child’s best interest.</p>
+      <p>Mother’s Initials: <input type="text" class="w1" id="ini1m"> &nbsp; Father’s Initials: <input type="text" class="w1" id="ini1f"></p>
+      <p>2. We recognize that our child’s needs will change and grow as the child matures; we have made a good faith effort to take these changing needs into account so that the need for future modifications to the parenting plan are minimized.</p>
+      <p>Mother’s Initials: <input type="text" class="w1" id="ini2m"> &nbsp; Father’s Initials: <input type="text" class="w1" id="ini2f"></p>
+      <p>3. We recognize that the parent with physical custody will make the day-to-day decisions and emergency decisions while the child is residing with such parent.</p>
+      <p>Mother’s Initials: <input type="text" class="w1" id="ini3m"> &nbsp; Father’s Initials: <input type="text" class="w1" id="ini3f"></p>
+      <label class="opt" style="margin-top:12px"><input type="checkbox" id="agree"> We knowingly and voluntarily agree on the terms of this Parenting Plan. Each of us affirms that the information we have provided in this Plan is true and correct.</label>
+    </div>
+    <div class="sig"><div>Father’s Signature</div><div>Mother’s Signature</div></div>
+  </div>
+
+  <div class="blk" style="margin-top:.5in">
+    <h1 style="margin-bottom:10px">ORDER</h1>
+    <p>The Court has reviewed the foregoing Parenting Plan, and it is hereby made the order of this Court.</p>
+    <p>This Order entered on <input type="text" class="w25" id="orderDate">, 20<input type="text" class="w05" id="orderYear" style="width:.4in">.</p>
+    <div style="margin:.6in 0 0 50%;">
+      <div style="border-top:1px solid #111;padding-top:3px">JUDGE</div>
+      <div style="margin-top:.35in"><span class="ro" id="countyEcho"></span> COUNTY SUPERIOR COURT</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function () {
+  const KEY = 'parenting-plan-v1';
+  const NUM_KIDS = 5;
+
+  /* ---------- build repeating rows ---------- */
+  const kidsBody = document.querySelector('#kidsTable tbody');
+  const physBody = document.querySelector('#physTable tbody');
+  for (let i = 0; i < NUM_KIDS; i++) {
+    kidsBody.insertAdjacentHTML('beforeend',
+      `<tr><td><input type="text" id="kidName${i}"></td><td><input type="text" id="kidDob${i}"></td></tr>`);
+    physBody.insertAdjacentHTML('beforeend',
+      `<tr><td class="ro" id="physName${i}"></td><td class="ro" id="physDob${i}"></td>` +
+      ['mother','father','joint'].map(v => `<td class="c"><input type="radio" name="phys${i}" value="${v}" aria-label="${v}"></td>`).join('') + `</tr>`);
+  }
+
+  const majorBody = document.querySelector('#majorTable tbody');
+  const majors = ['Educational decisions','Non-emergency health care','Religious upbringing','Extracurricular activities', null, null];
+  majors.forEach((label, i) => {
+    majorBody.insertAdjacentHTML('beforeend',
+      `<tr><td style="width:2.6in">${label ? label : `<input type="text" id="majorLabel${i}" placeholder="other decision">`}</td><td>` +
+      ['mother','father','joint'].map(v => `<label class="opt inline"><input type="radio" name="major${i}" value="${v}">${v}</label>`).join('') + `</td></tr>`);
+  });
+
+  const holBody = document.querySelector('#holTable tbody');
+  const hols = ['Martin Luther King Day','Presidents’ Day','Mother’s Day','Memorial Day','Father’s Day','July Fourth','Labor Day','Halloween','Child(ren)’s Birthday(s)','Mother’s Birthday','Father’s Birthday','Religious Holidays:'];
+  const cell = (id) => `<td><input type="text" id="${id}" list="oddeven"></td>`;
+  hols.forEach((h, i) => holBody.insertAdjacentHTML('beforeend', `<tr><td>${h}</td>${cell('holM'+i)}${cell('holF'+i)}</tr>`));
+  for (let j = 0; j < 9; j++) {
+    holBody.insertAdjacentHTML('beforeend',
+      `<tr><td>${j===4||j===8 ? 'Other: ' : ''}<input type="text" id="holLabel${j}" style="width:${j===4||j===8?'75%':'100%'}"></td>${cell('holXM'+j)}${cell('holXF'+j)}</tr>`);
+  }
+
+  /* ---------- helpers ---------- */
+  const fields = () => Array.from(document.querySelectorAll('#doc input, #doc textarea, #doc select'));
+  const status = document.getElementById('status');
+  const flash = (msg) => { status.textContent = msg; clearTimeout(flash.t); flash.t = setTimeout(() => status.textContent = 'Autosaves in this browser', 2500); };
+
+  function collect() {
+    const data = {};
+    fields().forEach(el => {
+      if (el.type === 'radio') { if (el.checked) data['radio:' + el.name] = el.value; }
+      else if (el.type === 'checkbox') { if (el.id) data[el.id] = el.checked; }
+      else if (el.id) data[el.id] = el.value;
+    });
+    return data;
+  }
+  function apply(data) {
+    fields().forEach(el => {
+      if (el.type === 'radio') el.checked = data['radio:' + el.name] === el.value;
+      else if (el.type === 'checkbox') el.checked = !!data[el.id];
+      else if (el.id) el.value = data[el.id] ?? (el.tagName === 'SELECT' ? el.options[0].value : '');
+    });
+    refresh();
+  }
+
+  /* ---------- live behaviour ---------- */
+  function autosize(t) { t.style.height = 'auto'; t.style.height = Math.max(t.scrollHeight, 0) + 'px'; }
+  function show(id, on) { const el = document.getElementById(id); if (el) el.style.display = on ? '' : 'none'; }
+
+  function refresh() {
+    for (let i = 0; i < NUM_KIDS; i++) {
+      document.getElementById('physName' + i).textContent = document.getElementById('kidName' + i).value;
+      document.getElementById('physDob' + i).textContent = document.getElementById('kidDob' + i).value;
+    }
+    document.getElementById('countyEcho').textContent = document.getElementById('county').value || '____________________';
+    show('wkStartDayOther', document.getElementById('wkStartDay').value === 'other');
+    show('wkEndDayOther', document.getElementById('wkEndDay').value === 'other');
+    const m = document.getElementById('wdEndMode').value;
+    show('wdEndT', m === 'at'); show('wdEndPm', m === 'at'); show('wdEndOther', m === 'other');
+    document.querySelectorAll('#doc textarea').forEach(autosize);
+  }
+
+  let saveTimer;
+  function persist() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => {
+      try { localStorage.setItem(KEY, JSON.stringify(collect())); flash('Saved'); } catch (e) { flash('Autosave unavailable here — use Save answers'); }
+    }, 300);
+  }
+
+  document.getElementById('doc').addEventListener('input', () => { refresh(); persist(); });
+  document.getElementById('doc').addEventListener('change', () => { refresh(); persist(); });
+
+  // click a selected radio again to clear it
+  document.getElementById('doc').addEventListener('mousedown', e => {
+    let r = null;
+    if (e.target.type === 'radio') r = e.target;
+    else if (!e.target.matches('input, select, textarea')) r = e.target.closest('label.opt')?.querySelector('input[type=radio]') || null;
+    if (r) r.dataset.was = r.checked ? '1' : '';
+  });
+  document.getElementById('doc').addEventListener('click', e => {
+    const r = e.target.type === 'radio' ? e.target : null;
+    if (r && r.dataset.was === '1') { r.checked = false; r.dataset.was = ''; persist(); }
+  });
+  // typing in a blank next to an option selects that option
+  document.getElementById('doc').addEventListener('focusin', e => {
+    if (e.target.matches('input[type=text], select')) {
+      const opt = e.target.closest('label.opt');
+      const box = opt && opt.querySelector('input[type=radio], input[type=checkbox]');
+      if (box && !box.checked && e.target.value === '' ) { e.target.addEventListener('input', function once() { box.checked = true; persist(); e.target.removeEventListener('input', once); }); }
+    }
+  });
+  // stop label clicks on inner blanks from toggling the option
+  document.getElementById('doc').addEventListener('click', e => {
+    if (e.target.matches('label.opt input[type=text], label.opt select')) e.preventDefault();
+  }, true);
+
+  /* ---------- toolbar ---------- */
+  document.getElementById('btnPrint').onclick = () => { refresh(); window.print(); };
+  window.addEventListener('beforeprint', refresh);
+
+  document.getElementById('btnSave').onclick = () => {
+    const d = collect();
+    const who = [d.plaintiff, d.defendant].filter(Boolean).map(s => s.split(/\s+/).pop()).join('-v-') || 'draft';
+    const name = `Parenting-Plan-${who}-${new Date().toISOString().slice(0,10)}.json`;
+    const blob = new Blob([JSON.stringify({ form: 'ga-parenting-plan', version: 1, saved: new Date().toISOString(), data: d }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    flash('Downloaded ' + name);
+  };
+
+  document.getElementById('fileOpen').onchange = e => {
+    const f = e.target.files[0]; if (!f) return;
+    f.text().then(t => { const j = JSON.parse(t); apply(j.data || j); persist(); flash('Opened ' + f.name); })
+            .catch(() => flash('That file could not be read'));
+    e.target.value = '';
+  };
+
+  document.getElementById('btnClear').onclick = () => {
+    const b = document.getElementById('btnClear');
+    if (b.dataset.armed) { apply({}); try { localStorage.removeItem(KEY); } catch (e) {} b.textContent = 'Clear form'; delete b.dataset.armed; flash('Cleared'); return; }
+    b.dataset.armed = '1'; b.textContent = 'Click again to clear everything';
+    setTimeout(() => { b.textContent = 'Clear form'; delete b.dataset.armed; }, 3500);
+  };
+
+  /* ---------- notice ---------- */
+  try { if (localStorage.getItem('pp-notice-ok')) document.getElementById('notice').style.display = 'none'; } catch (e) {}
+  document.getElementById('noticeClose').onclick = () => { document.getElementById('notice').style.display = 'none'; try { localStorage.setItem('pp-notice-ok', '1'); } catch (e) {} };
+
+  /* ---------- start ---------- */
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+  if (saved) apply(saved); else refresh();
+})();
+</script>
+</body>
+</html>
